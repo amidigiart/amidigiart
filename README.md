@@ -94,3 +94,21 @@ S(M) = R — Meaning precedes Syntax.
 ---
 
 *Built from Braila, Romania. No VC. No team. Just work.*
+
+---
+
+## Part of the BRIDGRAI Coherence & Integrity Ecosystem
+
+This repository is part of a verified, cross-linked ecosystem for autonomous coordination, post-quantum cryptography, and semantic notarization.
+
+| Category | Key Repositories |
+|----------|-----------------|
+| **Mathematical Core** | [coherence-core](https://github.com/coherence-lab/coherence-core) — Kuramoto mean-field O(N), PQ Crypto (ML-KEM-1024, ML-DSA-87) |
+| **Autonomous Agents** | [ami-interplanetar](https://github.com/amidigiart/ami-interplanetar) — AMI Agent v2, 2 116 structural proofs |
+| **Agent Safety** | [interplanetary-agents](https://github.com/amidigiart/interplanetary-agents) — Guardian Swarm, Delayed Human Anchor |
+| **Semantic Notarization** | [amistampai.com](https://github.com/amidigiart/amistampai.com) — ECDSA P-256, Tezos blockchain, 20 languages |
+| **Applied Coherence** | [microgrid-stabilizer](https://github.com/coherence-lab/microgrid-stabilizer), [aerial-coordination](https://github.com/coherence-lab/aerial-coordination), [traffic-phase-optimizer](https://github.com/coherence-lab/traffic-phase-optimizer) |
+| **Full Ecosystem** | [93 repositories](https://github.com/amidigiart) across amidigiart + [coherence-lab](https://github.com/coherence-lab) |
+
+**Author:** Mihai Roșca · [ORCID 0009-0001-1422-6209](https://orcid.org/0009-0001-1422-6209) · [bridgrai.com](https://bridgrai.com)
+**License:** Proprietary — all rights reserved. See [LICENSE](LICENSE).
